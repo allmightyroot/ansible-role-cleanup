@@ -23,12 +23,12 @@ repos:
   # <<< END managed baseline
 
   - repo: https://github.com/adrienverge/yamllint
-    rev: v1.35.1
+    rev: v1.38.0
     hooks:
       - id: yamllint
         args: ["-c", ".yamllint"]
 
   - repo: https://github.com/ansible/ansible-lint
-    rev: v26.6.0
+    rev: v26.10.1
     hooks:
       - id: ansible-lint

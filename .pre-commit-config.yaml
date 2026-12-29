@@ -37,3 +37,6 @@ repos:
     rev: v26.11.1
     hooks:
       - id: ansible-lint
+        # The hook git-clones requirements.yml; an inherited GIT_INDEX_FILE makes that
+        # clone overwrite this repo's index during `git commit -a` or `git commit -- <file>`.
+        entry: env -u GIT_INDEX_FILE python3 -m ansiblelint -v --force-color
